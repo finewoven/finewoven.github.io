@@ -1,0 +1,118 @@
+body {
+    background-image: url("resources/bg.png");
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+h1 {
+    font-weight: 800;
+    padding: 0.5em;
+    margin: 0;
+    color: white;
+    text-shadow: 0 -.13rem #636b78;
+    text-align: center;
+}
+
+.header {
+    background-image: linear-gradient(to bottom, #BECEE1, #587396);
+    position: sticky;
+    top: 0;
+    background-color: #BECEE1;
+}
+
+p {
+    margin: 15px;
+    font-weight: 500;
+    font-size: 1.25rem;
+}
+
+.me {
+    margin: auto;
+    display: block;
+}
+
+li img {
+    width: 3rem;
+    padding: 0;
+    margin: 0;
+}
+
+li h6 {
+    padding: 0;
+    margin: 0;
+    text-align: center;
+    color: white;
+}
+
+ul {
+    list-style-type: none;
+    display: flex;
+    padding-bottom: 10px;
+    padding-top: 10px;
+    margin-bottom: 0;
+}
+
+#socials {
+    margin: auto;
+    margin-bottom: 0;
+}
+
+#blog {
+    margin-right: 4.2rem;
+    margin-bottom: 0;
+}
+
+.nav {
+    background-image: linear-gradient(to bottom, #585858, #1C1C1C);
+    bottom: 0;
+    position: fixed;
+    margin-bottom: 0;
+    margin-top: 0;
+    width: 100%;
+    background-color: #1C1C1C;
+}
+
+.current {
+    background-color: #ffffff15;
+    border-radius: 10px;
+}
+
+a {
+    margin: auto;
+    text-decoration: none;
+}
+
+.socialCard {
+    background-color: #F7F7F7;
+    display: flex;
+    margin: 35px;
+    border-radius: 1.74rem;
+    color: black;
+}
+
+.socialCard h2 {
+    margin-left: 2rem;
+    margin-top: auto;
+    margin-bottom: auto;
+    font-size: 1.75rem;
+}
+
+.socialCard img {
+    margin: 1rem;
+    border-radius: 1rem;
+}
+
+.notice {
+    font-size: 0.75rem;
+    color: #585858;
+}
+
+.unimportant {
+    text-shadow: 0 0 black;
+    color: black;
+}
+
+.socialCard img {
+    max-width: 12rem;
+}
